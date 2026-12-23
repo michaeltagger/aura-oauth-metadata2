@@ -1,0 +1,13 @@
+{
+  "client_id": "https://michaeltagger.github.io/aura-oauth-metadata2/client-metadata.json",
+  "client_name": "AURA Code",
+  "redirect_uris": [
+    "http://127.0.0.1:3040/api/creative/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
